@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Car Rental Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Page Title</title>
+    <script language="javascript" type="text/javascript">
+        function redirect()
+        {
+            window.location="file:///C:/Users/MEET/OneDrive/Documents/Car Rental/cars/cars.html";
+        }
+        document.addEventListener("DOMContentLoaded", function () {
+        const sourceForm = document.getElementById("sourceForm");
+        const submitButton = document.getElementById("submitData");
+
+            submitButton.addEventListener("click", function () {
+                const pickupDate1 = sourceForm.elements.pickupDate1.value;
+                const dropDate1 = sourceForm.elements.dropDate1.value;
+                // Get the form data
+                localStorage.setItem("collectedDate1", pickupDate1);
+                localStorage.setItem("collectedDate2", dropDate1);
+
+        // Redirect to the other HTML page (destination.html)
+        });
+    });
+    </script>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <head>
+        <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+       
+</head>
+<body>
+    <header>
+        <a href="#" class="logo"><img src="C:\Users\MEET\OneDrive\Documents\Car Rental\logo_cars_rent_white-png-small.png" alt=""></a>
+        <div class="bx bx-menu" id="menu-icon"></div>
+		<ul class="navbar" type="none">
+			<li><a href="#home">Home</a></li>
+			<li><a href="#ride">Ride</a></li>
+			<li><a href="#service">Service</a></li>
+			<li><a href="#about">About</a></li>
+			<li><a href="#review">Review</a></li>
+        </ul>
+        <div class="header-btn">
+            <a href="carlogin.html" class="log-in">Log in</a>
+            <a href="signin.html" class="sign-in">Sign in</a>
+        </div>
+    </header>
+    <section class="home" id="home">
+        <div class="text">
+           <h1><span>Looking</span> to <br>rent a car</h1>
+           <p>book every ride with premium exprience from CARS-RENT</p>
+        </div>
+        <div class="home-img">
+            <div class="rhombus">
+                <img src="purepng.com-white-mclaren-650s-sprint-carcarvehicletransportmclaren-961524657472avfja.png" alt="">
+            </div>
+        </div>
+        <div class="rhombus2"></div>
+        <div class="form-container">
+            <form action="" id="sourceForm">
+                <div class="input-box">
+                    <span>Location</span>
+                    <input type="search" name="" id="place1" placeholder="search places">
+
+                </div>
+                <div class="input-box">
+                    <span>Pick-Up Date</span>
+                    <input type="date" name="pickupDate1" id="pickupDate1">
+                </div>
+                <div class="input-box">
+                    <span>Return Date</span>
+                    <input type="date" name="dropDate1" id="dropDate1">
+                </div>
+                <input type="button" name="submit" id="submitData" value="submit" class="btn" onclick="redirect();">
+            </form>
+           
+        </div>
+    </section>
+    <section class="ride" id="ride">
+        <div class="heading">
+            <span>How Its Works</span>
+            <h1>Rent with 3 easy Steps</h1>
+        </div>
+        <div class="ride-container">
+            <div class="box">
+                <i class='bx bxs-map-pin' ></i>
+                <h2>Choose A Location</h2>
+                <p>choose the location from a map where you want to pick up a car for a rent, you can get a car from the place that you select in the map</p>
+            </div>
+            <div class="box">
+                <i class='bx bx-calendar'></i>
+                <h2>Pick-Up Date</h2>
+                <p>choose the date when you want to pick up a car for a rent, you get the car at the day that you select in pick-up date at your selected location</p>
+            </div>
+            
+            <div class="box">
+                <i class='bx bx-car'></i>
+                <h2>Book A Car</h2>
+                <p>book the car which you want to rent with the information of location and date, after geting payment you get a car from your information</p>
+            </div>
+        </div>
+    </section>
+    <div class="heading">
+    <div class="ride-cars">
+        <a href="" class="btn"> Privious Ride Info</a>
+    </div>
+</div>
+    <section class="service" id="service">
+        <div class="heading">
+            <span>Premium Services</span>
+            <h1>Explore Top And Exclusive Deals <br> From Top Rated Dealers</h1>
+        </div>
+        <div class="services-container">
+            <div class="box">
+                <div class="box-img">
+                    <img src="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\civic.jpg" alt="">
+                </div>
+                <h3>2019 Honda Sivic Type R RWD <br> 2.0 Liter Turbo Inline-4 petrol engine <br> Manual</h3>
+                <h2>680₹ / hr</h2>
+                <a href="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\honda.html" class="btn">Rent Now</a>
+            </div>
+            <div class="box">
+                <div class="box-img">
+                    <img src="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\gwagon.jpg" alt="">
+                </div>
+                <h3>2022 Mercedes G Wagon G63 4x4<br> 4.0 Liter Twin Turbo v8 petrol engine <br> Automatic</h3>
+                <h2>4200₹ / hr</h2>
+                <a href="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\gwagon.html" class="btn">Rent Now</a>
+            </div>
+            <div class="box">
+                <div class="box-img">
+                    <img src="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\dodge.jpg" alt="">
+                </div>
+                <h3>2017 Dodge Challenger Hellcat RWD <br> 6.2 Liter Supercharger v8 petrol engine <br> Manual</h3>
+                <h2>2400₹ / hr</h2>
+                <a href="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\dodge.html" class="btn">Rent Now</a>
+            </div>
+            <div class="box">
+                <div class="box-img">
+                    <img src="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\rollsroysee.webp" alt="">
+                </div>
+                <h3>2020 Rolls Royce Black Badge AWD <br> 6.8 Liter BiTurbo v12 petrol engine <br> Automatic</h3>
+                <h2>5500₹ / hr</h2>
+                <a href="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\rollsroyse.html" class="btn">Rent Now</a>
+            </div>
+            <div class="box">
+                <div class="box-img">
+                    <img src="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\jeep.webp" alt="">
+                </div>
+                <h3>2023 Jeep Wrangler Rubicon 4x4 <br> 2.0 Liter Turbo Inline-4 petrol engine <br> Manual</h3>
+                <h2>1800₹ / hr</h2>
+                <a href="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\jeeprubicon.html" class="btn">Rent Now</a>
+            </div>
+            <div class="box">
+                <div class="box-img">
+                    <img src="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\landcruiser.webp" alt="">
+                </div>
+                <h3>2017 Toyota Land Cruiser AWD <br> 4.5 Liter Turbo v8 Diesel engine <br> Manual</h3>
+                <h2>2800₹ / hr</h2>
+                <a href="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\toyotaland.html" class="btn">Rent Now</a>
+            </div>
+            <div class="box">
+                <div class="box-img">
+                    <img src="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\porsche.webp" alt="">
+                </div>
+                <h3>1989 Porsche 911 RWD <br> 3.3 Liter Turbo Inline-6 Pegtrol engine <br> Manual</h3>
+                <h2>6000₹ / hr</h2>
+                <a href="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\porsche911.html" class="btn">Rent Now</a>
+            </div>
+            <div class="box">
+                <div class="box-img">
+                    <img src="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\bmw.webp" alt="">
+                </div>
+                <h3>2022 BMW M5 CS RWD <br> 4.4 Liter Twin Turbo v8 Pegtrol engine <br> Automatic</h3>
+                <h2>5200₹ / hr</h2>
+                <a href="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\bmwm5.html" class="btn">Rent Now</a>
+            </div>
+        </div>
+        <div class="service-cars">
+            <a href="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\cars.html" class="btn">Showe More</a>
+        </div>
+    </section>
+    <section class="about" id="about">
+        <div class="heading">
+            <span>About Our Website</span>
+            <h1>Premium Experiences For Our Customers</h1>
+        </div>
+        <div class="about-container">
+            <div class="about-img">
+                <img src="lambo.png" alt="">
+            </div>
+            <div class="about-text">
+                <span>About Us</span>
+                <p>Welcome to car rental your gateway to a world of convenience and freedom on the road. We are thrilled to present a seamless and hassle-free way to embark on your journeys, offering a fleet of meticulously maintained vehicles ready to take you wherever adventure calls. Whether you're seeking a stylish ride for a business trip, a spacious SUV for a family vacation, or an eco-friendly option for your daily commute, our Car Rental services provide the perfect solution. Experience unparalleled comfort, flexibility, and the joy of exploration with car rental.</p>
+            </div>
+        </div>
+    </section>
+    <section class="review" id="review">
+        <div class="heading">
+            <span>Reviews</span>
+            <h1>What Our Customers Says</h1>
+        </div>
+        <div class="review-container">
+            <div class="box">
+                <div class="rev-img">
+                    <img src="" alt="">
+                </div>
+                <h2>Meet Dave</h2>
+                <div class="stars">
+                    <i class='bx bxs-star' ></i>
+                    <i class='bx bxs-star' ></i>
+                    <i class='bx bxs-star' ></i>
+                    <i class='bx bxs-star' ></i>
+                    <i class='bx bxs-star' ></i>
+                </div>
+                <p>Best website for rent a car. They have good services and well maintained car collection.</p>
+            </div>
+            <div class="box">
+                <div class="rev-img">
+                    <img src="" alt="">
+                </div>
+                <h2>Anuja Malviya</h2>
+                <div class="stars">
+                    <i class='bx bxs-star' ></i>
+                    <i class='bx bxs-star' ></i>
+                    <i class='bx bxs-star' ></i>
+                    <i class='bx bxs-star' ></i>
+                    <i class='bx bxs-star-half' ></i>
+                </div>
+                <p>They have nice collection of the cars </p>
+            </div>
+            <div class="box">
+                <div class="rev-img">
+                    <img src="" alt="">
+                </div>
+                <h2>Urvi</h2>
+                <div class="stars">
+                    <i class='bx bxs-star' ></i>
+                    <i class='bx bxs-star' ></i>
+                    <i class='bx bxs-star' ></i>
+                    <i class='bx bx-star' ></i>
+                    <i class='bx bx-star' ></i>
+            </div>
+            <p>Nice ride for car lover and they provides best services</p>
+        </div>
+        
+    </section>
+    <div class="heading">
+        <h1>Thanks For Wisiting Our Website</h1>
+    </div>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left">
+                <h3>Contact Us</h3>
+                <p>123 Car Rental St.</p>
+                <p>City, State ZIP</p>
+                <p>Email: meetdave1113@gmail.com</p>
+                <p>Phone: (123) 456-7890</p>
+            </div>
+            <div class="footer-center">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="C:\Users\MEET\OneDrive\Documents\Car Rental\cars\cars.html">Cars</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-right">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class='bx bxl-facebook-circle' ></i></a>
+                    <a href="#"><i class='bx bxl-twitter' ></i></a>
+                    <a href="#"><i class='bx bxl-instagram'></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+  
+</body>
+</html>

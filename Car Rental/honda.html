@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Car Rental Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honda civic</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="carsbooking.css">
+    
+    <link src=" https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="carsbooking.css">
+        </head>
+<body>
+    <header>
+        <a href="C:\Users\MEET\OneDrive\Documents\Car Rental\project.html" class="logo"><img src="C:\Users\MEET\OneDrive\Documents\Car Rental\logo_cars_rent_white-png-small.png" alt=""></a>
+        <div class="bx bx-menu" id="menu-icon"></div>
+		<ul class="navbar" type="none">
+			<li><a href="#home">Home</a></li>
+			<li><a href="#ride">Ride</a></li>
+			<li><a href="#service">Service</a></li>
+			<li><a href="#about">About</a></li>
+			<li><a href="#review">Review</a></li>
+        </ul>
+        <div class="header-btn">
+          <a href="C:\Users\MEET\OneDrive\Documents\Car Rental\carlogin.html" class="log-in">Log in</a>
+          <a href="C:\Users\MEET\OneDrive\Documents\Car Rental\signin.html" class="sign-in">Sign in</a>
+        </div>
+    </header>
+    <section id="productdetail" class="section-p1">
+      <div class="box">
+        <div class="box-img">
+      <div class="single-pro-image">
+        <img src="civic.jpg" width="100%" id="mainimage" alt="">
+        <div class="small-img-group">
+            <div class="small-img-col">
+                <img src="civic3.jpg" width="100%" class="smallImg" alt="">
+            </div>
+            <div class="small-img-col">
+                <img src="civic4.webp" width="100%" class="smallImg" alt="">
+            </div>
+            <div class="small-img-col">
+                <img src="civic5.jpg" width="100%" class="smallImg" alt="">
+            </div>
+            <div class="small-img-col">
+                <img src="civic6.jpg" width="100%" class="smallImg" alt="">
+            </div>
+        </div>
+    </div>
+  
+  </div>
+
+        <div class="single-pro-details">
+            <h6>Home / Cars</h6>
+            <h4>2019 Honda Sivic Type R RWD</h4>
+            <h2>680₹ / hour</h2>
+            <h4>Car Details</h4>
+            <span>Engine:2.0 Liter Turbo Inline-4 petrol engine <br />
+                Fule: Petrol<br />
+                Horsepower: 306 @ 6500 rpm <br />
+                Torque: 295 lb-ft @ 2500-4500 rpm<br />
+                Drive Type: Rear Wheel Drive <br />
+            </span>
+        </div>
+      </div>
+    </section>
+    <div class="form-container">
+    <form action="" id="destinationForm">
+        <div class="input-box">
+            <span>Location</span>
+            <input type="search" name="" id="" placeholder="search places">
+
+        </div>
+        <div class="input-box">
+            <span>Pick-Up Date</span>
+            <input type="date" name="pickupDate" id="pickupDate" >
+        </div>
+        <div class="input-box">
+            <span>Return Date</span>
+            <input type="date" name="dropDate" id="dropDate">
+        </div>
+        <div class="input-box">
+            <span>Pick-Up Time</span>
+            <input type="time" name="" id="pickup-time">
+        </div>
+        <div class="input-box">
+            <span>Drop Time</span>
+            <input type="time" name="" id="drop-time">
+        </div>
+        <input type="button" name="submit" id="calculate-price" value="Book Now" class="btn btn-primary" data-toggle="modal" data-target="#exampleModalCenter">
+    </form>
+      <!-- Modal -->
+      <div class="modal fade" id="exampleModalCenter" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+          <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title">Total Booking Pricing</h4>
+              <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+              </button>
+            </div>
+            <div class="modal-body">
+                Car Price = <span id="car-price"></span><br>
+                Car Deposit = 5000₹ <br>
+                Final Price: <span id="total-price"></span> ₹
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+              <button type="button" onclick="document.getElementById('id01').style.display='block'"  class="btn btn-primary" data-dismiss="modal">Pay Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+   
+    </div>
+  
+          
+            <div id="id01" class="w3-modal">
+              <div class="w3-modal-content w3-card-4 w3-animate-zoom" style="max-width:600px">
+          
+                <div class="w3-center"><br>
+                  <span onclick="document.getElementById('id01').style.display='none'" class="w3-button w3-xlarge w3-hover-red w3-display-topright" title="Close Modal">&times;</span>
+                  <img src="img_avatar4.png" alt="Avatar" style="width:30%" class="w3-circle w3-margin-top">
+                </div>
+          
+                <form class="w3-container" action="/action_page.php">
+                  <div class="w3-section">
+                    <label><b>card number</b></label>
+                    <input class="w3-input w3-border w3-margin-bottom" type="text" placeholder="card number" name="usrname" required>
+                    <label><b>card holder name</b></label>
+                    <input class="w3-input w3-border w3-margin-bottom" type="text" placeholder="card holder" name="usrname" required>
+                    <label><b>expire date</b></label>
+                    <input class="w3-input w3-border w3-margin-bottom" type="text" placeholder="MM/YYYY" name="usrname" required>
+                    <label><b>cvv</b></label>
+                    <input class="w3-input w3-border" type="password" placeholder="&#9679;&#9679;&#9679;" name="cvv" minlength="3" maxlength="3" required>
+                    <button class="w3-button w3-block w3-green w3-section w3-padding" type="submit" id="done">Pay: <span id="pay-price"></span>₹</button> 
+                   
+                  </div>
+                </form>
+          
+                <div class="w3-container w3-border-top w3-padding-16 w3-light-grey">
+                  <button onclick="document.getElementById('id01').style.display='none'" type="button" class="w3-button w3-red">Cancel</button>
+                  
+                </div>
+                
+                </div>
+              </div>
+            </div>
+          </div>
+      
+    <script>
+        var mainimage = document.getElementById("mainimage");
+        var smallImg = document.getElementsByClassName("smallImg");
+
+        smallImg[0].onclick = function(){
+            mainimage.src = smallImg[0].src;
+        }
+        
+        smallImg[1].onclick = function(){
+            mainimage.src = smallImg[1].src;
+        }
+        
+        smallImg[2].onclick = function(){
+            mainimage.src = smallImg[2].src;
+        }
+        
+        smallImg[3].onclick = function(){
+            mainimage.src = smallImg[3].src;
+        }
+       // Define your pricing logic here
+       document.getElementById("calculate-price").addEventListener("click", function() {
+    // Get the values from the form
+    const pickupDate = new Date(document.getElementById("pickupDate").value);
+    const pickupTime = document.getElementById("pickup-time").value;
+    const dropDate = new Date(document.getElementById("dropDate").value);
+    const dropTime = document.getElementById("drop-time").value;
+
+    // Calculate the rental duration in hours
+    const pickupDateTime = new Date(pickupDate.toDateString() + " " + pickupTime);
+    const dropDateTime = new Date(dropDate.toDateString() + " " + dropTime);
+    const durationInHours = (dropDateTime - pickupDateTime) / 3600000; // 1 hour = 3600000 ms
+
+    // Calculate the price (replace with your own pricing logic)
+    const pricePerHour = 680; // Replace with your actual price per hour
+    const totalPrice = pricePerHour * durationInHours;
+    const finalPrice = totalPrice + 5000;
+
+    // Display the price
+    document.getElementById("car-price").textContent = totalPrice.toFixed(2); // Display with two decimal places
+    document.getElementById("total-price").textContent = finalPrice.toFixed(2); // Display with two decimal places
+    document.getElementById("pay-price").textContent = finalPrice.toFixed(2);
+  });
+document.addEventListener("DOMContentLoaded", function () {
+            const displayForm = document.getElementById("destinationForm");
+
+            // Retrieve the stored data from localStorage
+            const pickupDate = localStorage.getItem("collectedDate1");
+            const dropDate = localStorage.getItem("collectedDate2");
+
+            if (pdate1 && ddate1) {
+                // Set the values in the destination form
+                displayForm.elements.pickupDate.value = pickupDate;
+                displayForm.elements.dropDate.value = dropDate;
+            }
+        });
+
+        function openVideoModal() {
+  document.getElementById("video-modal").style.display = "block";
+}
+
+// Function to close the video modal
+function closeVideoModal() {
+  document.getElementById("video-modal").style.display = "none";
+}
+
+// Event listeners
+document.getElementById("done").addEventListener("click", openVideoModal);
+document.getElementById("close-video-button").addEventListener("click", closeVideoModal);
+</script>
+</body>
+</html>

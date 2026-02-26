@@ -1,0 +1,322 @@
+@import url('https://fonts.googleapis.com/css2?family=Judson&family=Poppins:wght@700&display=swap');
+*{
+	  margin: 0;
+	  padding: 0;
+	  box-sizing: border-box;
+	scroll-padding-top: 2rem;
+	font-family: "Poppins",sans-serif;
+	scroll-behavior: smooth;
+	list-style: none;
+	text-decoration: none;
+}
+:root{
+	--main-color: #CA6216;
+	--second-color: #ffac38;
+	--text-color: #444;
+	--gradient: linear-gradient(#ca6216, #ffac38);
+}
+html::-webkit-scrollbar{
+	width: 0.5rem;
+}
+
+html::-webkit-scrollbar-track{
+	background: transparent;
+}
+html::-webkit-scrollbar-thumb{
+	background: var(--main-color);
+	border-radius: 6rem;
+}
+section{
+	padding: 40px 100px;
+}
+header{
+	position: fixed;
+	width: 100%;
+	top: 0;
+	right: 0;
+	z-index: 1000;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: #eeeff1;
+	padding: 8px 100px;
+}
+.logo img{
+	width: 111px;
+	
+	
+}
+.navbar{
+	display: flex;
+}
+.navbar li{
+	position: relative;
+	text-decoration: none;
+	
+}
+.navbar a{
+	font-size: 1.5rem;
+	margin-top: 15px;
+	padding: 10px 25px;
+	color: var(--text-color);
+	font-weight: 500;
+	text-decoration: none;
+	bottom: -4px;
+}
+.navbar a::after{
+	content: '';
+	width: 0;
+	height: 4px;
+	background: var(--gradient);
+	position: absolute;
+	bottom: -4px;
+	left: 0;
+	transition: 0.5s; 
+}
+.navbar a:hover::after{
+	width: 100%;
+}
+#menu-icon {
+	font-size: 24px;
+	cursor: pointer;
+	z-index: 10001;
+	display: none;
+}
+.header-btn a{
+	padding: 10px 20px;
+	color: var(--text-color);
+	font-weight: 500;
+}
+.header-btn .sign-in {
+	background: #474fa0;
+	color: #fff;
+	border-radius: 3rem;
+	filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+}
+.header-btn .sign-in:hover {
+	background: var(--main-color);
+}
+.header-btn .log-in {
+	background: #d81111;;
+	color: #fff;
+	border-radius: 3rem;
+	filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+}
+.header-btn .log-in:hover {
+	background: var(--main-color);
+}
+.heading{
+	text-align: center;
+    margin-top: 3rem;
+}
+.heading span{
+	font-weight: 500;
+	text-transform: uppercase;
+}
+.heading h1{
+	font-size: 2rem;
+}
+.services-container{
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(400px, auto));
+	gap: 1rem;
+	margin-top: 3rem;
+}
+.services-container .box{
+	padding: 20px;
+	border-radius: 1rem;
+	box-shadow: 1px 4px 41px rgba(0,0,0,0.1);
+	transition: 1.5s;
+}
+.services-container .box .box-img{
+	width: 100%;
+	height: 200px;
+}
+.services-container .box .box-img img{
+	width: 100%;
+	height: 100%;
+	border-radius: 1rem;
+	object-fit: cover;
+	object-position: center;
+}
+.services-container .box h3{
+	font-weight: 500;
+}
+.services-container .box h2{
+	font-size: 1.1rem;
+	font-weight: 600;
+	color: var(--main-color);
+	margin: 0.2 rem 0 0.5rem;
+}
+.services-container .box:hover{
+	transform: scale(1);
+	box-shadow: 0px 2px 2px #000;
+	z-index: 2;
+}
+.services-container .box .btn{
+	display: flex;
+	justify-content: center;
+	background: #474fa0;
+	color: #fff;
+	padding: 20px;
+	border-radius: 0.5rem;
+}
+.services-container .box .btn:hover{
+	background: var(--main-color);
+	filter: drop-shadow(0px 7px 7px rgba(0, 0, 0, 0.25));
+}
+.service-cars .btn{ 
+	padding: 10px 20px;
+	background: #474fa0;
+	color: #fff;
+	border-radius: 2rem;
+	align-items: center;
+	display: grid;
+	text-align: center;
+	filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+	margin-top: 2rem;
+}
+.service-cars .btn:hover{
+	background: var(--main-color);
+}
+#productdetail{
+	display: flex;
+	margin-top: 5rem;
+}
+#productdetail .single-pro-image{
+	border-radius: 0.5rem;
+	width: 40%;
+	margin-left: 50px;
+}
+.small-img-group{
+	display: flex;
+	justify-content: space-between;
+}
+.small-img-col{
+	flex-basis: 24%;
+	cursor: pointer;
+}
+#productdetail .single-pro-details{
+	margin-left: 55rem;
+	width: 50%;
+	padding-top: 120px;
+	margin-top: -20rem;
+	margin-bottom: 12rem;
+
+}
+#productdetail .single-pro-details h4{
+	font-size: 30px;
+	padding: 40px 0 20px 0;
+}
+#productdetail .single-pro-details h2{
+	font-size: 36px;
+	color: var(--main-color);
+} 
+#productdetail .single-pro-details span{
+	line-height: 25px;
+	text-decoration: underline;
+	font-size: 20px;
+}
+.form-container{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+}
+.form-container form{
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 1rem;
+	position: absolute;
+	top: 52rem;
+	left: 150px;
+	background: #eeeff1;
+	padding: 20px;
+	border-radius: 0.5rem;
+}
+.input-box{
+	flex: 5 5 9rem;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+}
+.input-box span{
+    font-weight: 500;
+}
+.input-box input{
+	padding: 15px;
+	outline: none;
+	border: none;
+	background: #eeeff1;
+	border-radius: 0.5rem;
+	font-size: 1.5rem;
+}
+.form-container form .btn{
+	flex: 1 1 7rem;
+	padding: 20px 84px;
+	border: none;
+	border-radius: 1rem;
+	background: #474fa0;
+	color: #fff;
+	font-size: 1rem;
+	font-weight: 500;
+}
+.form-container form .btn:hover{
+	background: var(--main-color);
+}
+.modal-footer btn btn-default2{
+	color: var(--main-color);
+}
+.swiper {
+    width: 50%;
+    height: 50%;
+  }
+
+  .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .section-p1 .box{
+	padding: 5px;
+	border-radius: 1rem;
+	box-shadow: 1px 4px 41px rgba(0,0,0,0.1);
+	transition: 1.5s;
+}
+.section-p1 .box .box-img{
+	width: 100%;
+	height: 200px;
+}
+.section-p1 .box .box-img img{
+	width: 100%;
+	height: 100%;
+	border-radius: 1rem;
+	object-fit: cover;
+	object-position: center;
+}
+  .swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .swiper {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .section-p1 .box .box-img .single-pro-image {
+	width: 180%;
+	height: 220%;
+	border-radius: 1rem;
+	object-fit: cover;
+	object-position: center;
+}
+.modal-footer.btn .btn-primary:hover{
+	color: var(--main-color);
+}
